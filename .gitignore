@@ -1,0 +1,18 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+# Taichi cache
+ti-cache/
+# System files
+.DS_Store
+Thumbs.db
+# VSCode
+.vscode/
+*.swp
+*.swo
+# Temp logs
+*.log
+tmp/
